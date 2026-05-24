@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/JellyMusicAcademy/static/css/main.3c8b347f.css",
+    "main.js": "/JellyMusicAcademy/static/js/main.796cad35.js",
+    "static/media/ComicKings.otf": "/JellyMusicAcademy/static/media/ComicKings.ff3351fbec8978a9884e.otf",
+    "index.html": "/JellyMusicAcademy/index.html",
+    "main.3c8b347f.css.map": "/JellyMusicAcademy/static/css/main.3c8b347f.css.map",
+    "main.796cad35.js.map": "/JellyMusicAcademy/static/js/main.796cad35.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3c8b347f.css",
+    "static/js/main.796cad35.js"
+  ]
+}
